@@ -1,0 +1,5 @@
+[
+  { "Name": "Bench Press", "Duration": 60 },
+  { "Name": "Squat", "Duration": 70 },
+  { "Name": "Running", "Duration": 30 }
+]

@@ -1,0 +1,14 @@
+/Users/heo/JsonApp/bin/Debug/net10.0/JsonApp
+/Users/heo/JsonApp/bin/Debug/net10.0/JsonApp.deps.json
+/Users/heo/JsonApp/bin/Debug/net10.0/JsonApp.runtimeconfig.json
+/Users/heo/JsonApp/bin/Debug/net10.0/JsonApp.dll
+/Users/heo/JsonApp/bin/Debug/net10.0/JsonApp.pdb
+/Users/heo/JsonApp/obj/Debug/net10.0/JsonApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/heo/JsonApp/obj/Debug/net10.0/JsonApp.AssemblyInfoInputs.cache
+/Users/heo/JsonApp/obj/Debug/net10.0/JsonApp.AssemblyInfo.cs
+/Users/heo/JsonApp/obj/Debug/net10.0/JsonApp.csproj.CoreCompileInputs.cache
+/Users/heo/JsonApp/obj/Debug/net10.0/JsonApp.dll
+/Users/heo/JsonApp/obj/Debug/net10.0/refint/JsonApp.dll
+/Users/heo/JsonApp/obj/Debug/net10.0/JsonApp.pdb
+/Users/heo/JsonApp/obj/Debug/net10.0/JsonApp.genruntimeconfig.cache
+/Users/heo/JsonApp/obj/Debug/net10.0/ref/JsonApp.dll
